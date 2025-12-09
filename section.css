@@ -1,0 +1,196 @@
+body {
+  min-height: 100vh;
+  display: grid;
+  place-content: center;
+  background-color: #f5f5f5;
+  overflow: hidden;
+}
+#box {
+  max-width: 1440px;
+  display: grid;
+  grid-template-areas:
+    "aa aa bb cc"
+    "dd ee ee cc";
+  grid-auto-columns: 1tr;
+  gap: 30px;
+  margin: 1rem;
+  transform: scale(0.7); /* thu nhỏ lại cho vừa màn hình */
+  transform-origin: center;
+}
+.Daniel {
+  position: relative;
+  grid-area: aa;
+  border-radius: 10px;
+  background-color: #733fc7;
+  width: 540px;
+  height: 285px;
+  padding: 35px;
+  overflow: hidden;
+  box-shadow: 20px 20px 50px grey;
+  line-height: 1.6;
+}
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.title {
+  display: flex;
+  flex-direction: column;
+}
+.Daniel h3 {
+  color: #f4f4f4;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+.Daniel b {
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 700;
+}
+.Daniel p {
+  color: #e8d9ff;
+  font-size: 14px;
+}
+.avatar {
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  border: 3px solid #5633b7;
+}
+.Daniel *:not(.icon) {
+  position: relative;
+  z-index: 1;
+}
+.icon {
+  position: absolute;
+  top: 10px;
+  right: 65px;
+  z-index: 0;
+}
+.Jonathan {
+  position: relative;
+  grid-area: bb;
+  background-color: #485469;
+  border-radius: 10px;
+  padding: 35px;
+  width: 255px;
+  height: 285px;
+  line-height: 1.6;
+  box-shadow: 20px 20px 50px grey;
+}
+.Jonathan h3 {
+  color: #b0b6c4;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+.Jonathan b {
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 700;
+}
+.Jonathan p {
+  color: #d5e1ef;
+  font-size: 14px;
+}
+.Jonathan img {
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+}
+.Kira {
+  position: relative;
+  grid-area: cc;
+  background-color: #ffffff;
+  border-radius: 10px;
+  width: 250px;
+  height: 650px;
+  padding: 35px;
+  line-height: 1.6;
+  box-shadow: 20px 20px 50px grey;
+}
+.Kira img {
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+}
+.Kira h3 {
+  color: #4e515a;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+.Kira b {
+  color: #4e515a;
+  font-size: 21px;
+  font-weight: 700;
+}
+.Kira p {
+  color: #4e515a;
+  font-size: 14px;
+}
+.Jeanette {
+  position: relative;
+  grid-area: dd;
+  background-color: #ffffff;
+  border-radius: 10px;
+  width: 260px;
+  height: 285px;
+  padding: 30px;
+  line-height: 1.6;
+  box-shadow: 20px 20px 50px grey;
+}
+.Jeanette img {
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+}
+.Jeanette h3 {
+  color: #4e515a;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+.Jeanette b {
+  color: #4e515a;
+  font-size: 21px;
+  font-weight: 700;
+}
+.Jeanette p {
+  color: #4e515a;
+  font-size: 14px;
+}
+.Patrick {
+  position: relative;
+  grid-area: ee;
+  background-color: #191f2d;
+  border-radius: 10px;
+  width: 540px;
+  height: 285px;
+  padding: 30px;
+  line-height: 1.6;
+  box-shadow: 20px 20px 50px grey;
+}
+.Patrick img {
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  border: 2px solid #705baa;
+}
+.Patrick h3 {
+  color: #c8ccd5;
+  font-size: 14px;
+  font-weight: 500;
+  margin: 0;
+}
+.Patrick b {
+  color: #c8ccd5;
+  font-size: 21px;
+  font-weight: 700;
+}
+.Patrick p {
+  color: #c8ccd5;
+  font-size: 14px;
+}
